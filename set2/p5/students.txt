@@ -1,0 +1,5 @@
+2026-001|Maricar Vinluan|BSIT - A|90.0
+2026-002|cacai|bsit|90.0
+2026-003|Catherine Mamaril|BIT|98.5
+2026-004|royce|BSHM|90.0
+2026-005|Matthew|BSIT|89.0
